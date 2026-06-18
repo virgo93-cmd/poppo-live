@@ -18,17 +18,13 @@ export default function Hero() {
         {/* Premium Action Buttons - Upgraded Style */}
         <div className="flex flex-col gap-3.5 px-4 mb-10">
           <a 
-            href="https://invite-poppo.com/2xkmr4" 
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/redirecting?type=host" 
             className="block w-full bg-gradient-to-r from-red-600 to-rose-500 hover:from-red-500 hover:to-rose-400 text-white text-xs font-black py-4 rounded-xl uppercase tracking-wider transition-all duration-300 transform active:scale-[0.98] text-center shadow-[0_4px_20px_rgba(225,29,72,0.4)] border border-red-500/20"
           >
             Join as Host
           </a>
           <a 
-            href="https://invite-poppo.com/pSjNJD" 
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/redirecting?type=agency" 
             className="block w-full bg-slate-900/80 hover:bg-slate-800/90 border border-slate-700 hover:border-slate-500 text-white text-xs font-black py-4 rounded-xl uppercase tracking-wider transition-all duration-300 transform active:scale-[0.98] text-center shadow-[0_4px_15px_rgba(0,0,0,0.5)]"
           >
             Become Agency
@@ -44,9 +40,7 @@ export default function Hero() {
             
             {/* Playstore Button Using Local Asset */}
             <a 
-              href="https://invite-poppo.com/2xkmr4"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/redirecting?type=host"
               className="inline-block transition hover:opacity-80"
             >
               <Image 
@@ -60,9 +54,7 @@ export default function Hero() {
 
             {/* Appstore Button Using Local Asset */}
             <a 
-              href="https://invite-poppo.com/2xkmr4"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/redirecting?type=host"
               className="inline-block transition hover:opacity-80"
             >
               <Image 
